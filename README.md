@@ -80,7 +80,7 @@ We value contributions that improve:
 
 For collaboration or integration inquiries:
 - GitHub Issues (preferred)
-- Email: **your-contact-email@domain.com** (replace this)
+- Email: **support@medsignal.ai** (replace this)
 
 ---
 © MedSignal AI
